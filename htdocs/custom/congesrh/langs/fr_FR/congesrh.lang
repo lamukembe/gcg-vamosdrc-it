@@ -1,0 +1,10 @@
+CongesRHModuleName=Conges RH
+CongesRHModuleDesc=Gestion RH des conges employes avec workflow manager et RH
+CongesRHSetup=Configuration Conges RH
+CongesRHAnnualQuota=Quota annuel
+CongesRHMaxCarryover=Cumul maximum de conges non pris
+CongesRHProlongedThreshold=Seuil absence prolongee
+CongesRHRequireManager=Validation manager obligatoire
+CongesRHDefaultRhUser=Utilisateur RH par defaut
+CongesRHApiToken=Jeton API mobile
+CongesRHNotifications=Notifications
